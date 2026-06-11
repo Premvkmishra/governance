@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+supabase
+groq
+python-dotenv
+pydantic
+pydantic-settings
+websockets
+aiosmtplib
+psycopg2-binary
+asyncpg
+httpx
